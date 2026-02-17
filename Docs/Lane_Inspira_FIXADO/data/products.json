@@ -1,0 +1,47 @@
+[
+  {
+    "id": "li-0001",
+    "titulo": "Organizador de Gaveta Ajustável",
+    "slug": "organizador-de-gaveta-ajustavel",
+    "loja": "shopee",
+    "url_afiliado": "https://shopee.com.br/",
+    "imagem": "https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=1200&q=60",
+    "preco": "",
+    "categoria": "Organização",
+    "ambiente": "Quarto",
+    "tags": ["organização", "gaveta", "prático"],
+    "resumo_curto": "Ideal para separar roupas íntimas, meias e acessórios sem bagunça.",
+    "destaque": true,
+    "data_add": "2025-12-19"
+  },
+  {
+    "id": "li-0002",
+    "titulo": "Jogo de Potes Herméticos (Cozinha)",
+    "slug": "jogo-de-potes-hermeticos-cozinha",
+    "loja": "mercadolivre",
+    "url_afiliado": "https://www.mercadolivre.com.br/",
+    "imagem": "https://images.unsplash.com/photo-1585238341710-4d3b5a0c6c17?auto=format&fit=crop&w=1200&q=60",
+    "preco": "",
+    "categoria": "Cozinha",
+    "ambiente": "Cozinha",
+    "tags": ["cozinha", "potes", "mantimentos"],
+    "resumo_curto": "Ajuda a manter mantimentos organizados e evita desperdício.",
+    "destaque": true,
+    "data_add": "2025-12-19"
+  },
+  {
+    "id": "li-0003",
+    "titulo": "Luminária de Mesa Minimalista",
+    "slug": "luminaria-de-mesa-minimalista",
+    "loja": "amazon",
+    "url_afiliado": "https://www.amazon.com.br/",
+    "imagem": "/assets/img/placeholder-product.jpg",
+    "preco": "",
+    "categoria": "Decoração",
+    "ambiente": "Sala",
+    "tags": ["decoração", "luminária", "ambiente"],
+    "resumo_curto": "Luz aconchegante para leitura ou mesa lateral, com visual clean.",
+    "destaque": false,
+    "data_add": "2025-12-19"
+  }
+]

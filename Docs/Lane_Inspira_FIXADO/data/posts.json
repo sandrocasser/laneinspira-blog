@@ -1,0 +1,78 @@
+[
+  {
+    "id": "post-0001",
+    "titulo": "Como organizar um apartamento pequeno sem gastar muito",
+    "slug": "como-organizar-apartamento-pequeno-sem-gastar-muito",
+    "categoria": "Apartamento pequeno",
+    "tags": ["organização", "apartamento pequeno", "custo-benefício"],
+    "imagem": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=60",
+    "resumo": "Um guia prático com passos simples e itens que realmente ajudam a ganhar espaço e manter tudo em ordem.",
+    "conteudo": [
+      {
+        "type": "p",
+        "text": "Apartamento pequeno pode ser super aconchegante — o segredo é reduzir o excesso e organizar de um jeito funcional. Aqui vai um passo a passo prático para você aplicar hoje."
+      },
+      {
+        "type": "h2",
+        "text": "1) Comece pelo que atrapalha sua rotina"
+      },
+      {
+        "type": "p",
+        "text": "Escolha um cômodo e identifique os pontos de bagunça: bancada lotada, gavetas sem divisão, armário sem categorias. Resolver 1 ponto por vez dá resultado rápido."
+      },
+      {
+        "type": "h2",
+        "text": "2) Use organizadores simples (e consistentes)"
+      },
+      {
+        "type": "p",
+        "text": "O melhor organizador é o que você usa sem esforço. Potes, divisórias e caixas funcionam muito bem quando você padroniza por categoria."
+      },
+      {
+        "type": "h2",
+        "text": "3) Uma regra que muda tudo"
+      },
+      {
+        "type": "p",
+        "text": "Se entrou algo novo em casa, defina onde ele mora. Sem isso, tudo vira ‘temporário’ e a bagunça volta."
+      },
+      {
+        "type": "h2",
+        "text": "FAQ"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Qual o melhor primeiro cômodo para organizar? O que mais impacta sua rotina (geralmente cozinha ou quarto).",
+          "Preciso comprar um monte de coisa? Não. Comece com o que já tem e só depois complete com organizadores.",
+          "Como manter? Pequenas rotinas: 5 minutos por dia já fazem muita diferença."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A seguir, separei alguns achadinhos que combinam com esse tema."
+      }
+    ],
+    "data": "2025-12-20"
+  },
+  {
+    "id": "post-0002",
+    "titulo": "Enxoval de casa nova: checklist por cômodo (sem exagero)",
+    "slug": "enxoval-casa-nova-checklist-por-comodo",
+    "categoria": "Casa nova",
+    "tags": ["casa nova", "enxoval", "checklist"],
+   "imagem": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=60",
+    "resumo": "Um checklist prático para montar sua casa nova com compras inteligentes, sem gastar com itens desnecessários.",
+    "conteudo": [
+      { "type": "p", "text": "Casa nova dá vontade de comprar tudo, eu sei. Mas dá pra montar um enxoval completo com estratégia: primeiro o essencial, depois o conforto e por fim a decoração." },
+      { "type": "h2", "text": "Cozinha (essencial)" },
+      { "type": "ul", "items": ["Potes herméticos", "Utensílios básicos", "Panos e organização"] },
+      { "type": "h2", "text": "Quarto (conforto)" },
+      { "type": "ul", "items": ["Jogo de cama", "Travesseiros bons", "Organização de guarda-roupa"] },
+      { "type": "h2", "text": "Banheiro (funcionalidade)" },
+      { "type": "ul", "items": ["Prateleiras e organizadores", "Toalhas", "Tapetinhos e cestos"] },
+      { "type": "p", "text": "No final do post, deixei achadinhos que ajudam muito no dia a dia." }
+    ],
+    "data": "2025-12-20"
+  }
+]
